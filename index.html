@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Divine Lotus Garden — A Wedding Invitation</title>
+  <meta name="description" content="With love from the groom’s family: an invitation to four wedding celebrations in February 2027 — Bhaat, Teeka &amp; Godh, Mehendi and the Wedding.">
+  <meta name="theme-color" content="#123C36">
+
+  <!-- WhatsApp / social link preview. Replace https://YOUR-INVITATION-ADDRESS (two places) with your live address. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Divine Lotus Garden">
+  <meta property="og:title" content="The Divine Lotus Garden — A Wedding Invitation">
+  <meta property="og:description" content="With love from the groom’s family · Four celebrations · 4–11 February 2027">
+  <meta property="og:url" content="https://YOUR-INVITATION-ADDRESS/">
+  <meta property="og:image" content="https://YOUR-INVITATION-ADDRESS/assets/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="कमल वाटिका — The Divine Lotus Garden: wedding celebrations, 4–11 February 2027">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Tiro+Devanagari+Hindi&display=swap">
+
+  <link rel="preload" as="image" href="assets/lotus-01-welcome.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123C36'/%3E%3Cg fill='none' stroke='%23E4BE72' stroke-width='2.4' stroke-linejoin='round'%3E%3Cpath d='M32 50C26 42 26 26 32 14c6 12 6 28 0 36z'/%3E%3Cpath d='M32 50C22 46 15 36 15 24c9 4 15 14 17 26z'/%3E%3Cpath d='M32 50c10-4 17-14 17-26-9 4-15 14-17 26z'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#scene-host">Skip to the invitation</a>
+
+  <div class="page" id="page">
+
+    <!-- Desktop: left side — title -->
+    <aside class="side side--left" aria-hidden="true">
+      <p class="side__eyebrow">A Six-Bloom Wedding Invitation</p>
+      <p class="side__hindi" lang="hi">कमल वाटिका</p>
+      <p class="side__title">The Divine Lotus Garden</p>
+      <span class="side__rule"></span>
+      <p class="side__sub">From the Groom’s Family</p>
+      <p class="side__dates">4 – 11 February 2027</p>
+      <p class="side__hint">Tap the lotus to let each bloom open.<br>Use ← → keys to wander the garden.</p>
+    </aside>
+
+    <!-- The portrait invitation -->
+    <main class="frame" id="frame" aria-label="The Divine Lotus Garden wedding invitation">
+
+      <div class="loader" id="loader" aria-hidden="true">
+        <svg viewBox="0 0 64 64" class="loader__lotus"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M32 50C26 42 26 26 32 14c6 12 6 28 0 36z"/><path d="M32 50C22 46 15 36 15 24c9 4 15 14 17 26z"/><path d="M32 50c10-4 17-14 17-26-9 4-15 14-17 26z"/></g></svg>
+      </div>
+
+      <div class="scene-host" id="scene-host" tabindex="-1">
+        <!-- Six scenes are built here from config.js -->
+      </div>
+
+      <!-- Transition water-ripple rings live above the scenes -->
+      <div class="fx-layer" id="fx-layer" aria-hidden="true"></div>
+
+      <!-- Top bar -->
+      <header class="topbar">
+        <p class="topbar__count" aria-hidden="true"><span id="count-current">01</span> / 06</p>
+        <p class="topbar__brand" id="topbar-brand">The Divine Lotus Garden</p>
+        <button class="icon-btn sound-btn" id="sound-btn" data-hint="Tap to mute" type="button" aria-pressed="true" aria-label="Music is on. Mute music">
+          <svg class="i-sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L11.5 6v12l-4.3-3.5H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.5 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <svg class="i-sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.2L11.5 6v12l-4.3-3.5H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M15 9a4.2 4.2 0 010 6M17.6 6.6a7.6 7.6 0 010 10.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+
+      <!-- Bottom navigation -->
+      <nav class="bottomnav" aria-label="Invitation screens">
+        <button class="icon-btn nav-arrow" id="prev-btn" type="button" aria-label="Previous screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ol class="dots" id="dots"></ol>
+        <button class="icon-btn nav-arrow" id="next-btn" type="button" aria-label="Next screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </nav>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <!-- Desktop: right side — ceremony navigation -->
+    <aside class="side side--right">
+      <p class="side__eyebrow">The Celebrations</p>
+      <ol class="ceremony-list" id="ceremony-list" aria-label="Jump to a screen"></ol>
+    </aside>
+  </div>
+
+  <!-- Screen-reader announcements -->
+  <p class="sr-only" id="announcer" aria-live="polite"></p>
+
+  <!-- Save the dates -->
+  <dialog class="sheet" id="dates-dialog" aria-labelledby="dates-title">
+    <div class="sheet__inner">
+      <button class="sheet__close" type="button" data-close aria-label="Close">×</button>
+      <p class="sheet__eyebrow">Save the Dates</p>
+      <h2 class="sheet__title" id="dates-title">Four celebrations, February 2027</h2>
+      <p class="sheet__status" id="dates-status"></p>
+      <button class="btn btn--gold" type="button" id="ics-btn">Download calendar file (.ics)</button>
+      <p class="sheet__small">Saved as all-day entries; timings will follow once confirmed.</p>
+      <p class="sheet__divider"><span>or add one at a time</span></p>
+      <ul class="sheet__list" id="gcal-list"></ul>
+    </div>
+  </dialog>
+
+  <!-- Share fallback -->
+  <dialog class="sheet" id="share-dialog" aria-labelledby="share-title">
+    <div class="sheet__inner">
+      <button class="sheet__close" type="button" data-close aria-label="Close">×</button>
+      <p class="sheet__eyebrow">Share Invitation</p>
+      <h2 class="sheet__title" id="share-title">Copy the invitation link</h2>
+      <label class="sr-only" for="share-input">Invitation link</label>
+      <input class="sheet__input" id="share-input" type="text" readonly>
+      <div class="sheet__row">
+        <button class="btn btn--gold" type="button" id="share-copy">Copy link</button>
+        <a class="btn btn--ghost" id="share-wa" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">This invitation needs JavaScript to open its lotus garden. Please open it in a regular browser.</p></noscript>
+
+  <script src="config.js"></script>
+  <script src="music.js"></script>
+  <script src="app.js"></script>
+  <script src="arcade-launcher.js"></script>
+</body>
+</html>
